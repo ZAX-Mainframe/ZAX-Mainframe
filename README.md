@@ -20,4 +20,4 @@ Whether you need a robust trading algorithm built from scratch or advanced risk 
 
 * Email:      zaxmainframe@gmail.com
 * LinkedIn:   https://www.linkedin.com/in/lukas-szyry-bb4846310
-* MQL5:       https://www.mql5.com/de/users/luxvs87
+* MQL5:       https://www.mql5.com/en/users/luxvs87
