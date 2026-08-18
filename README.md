@@ -18,6 +18,6 @@ Whether you need a robust trading algorithm built from scratch or advanced risk 
 
 📫 **How to reach me:**
 
-* Email:      dfdf
-* LinkedIn:   jh
+* Email:      zaxmainframe@gmail.com
+* LinkedIn:   https://www.linkedin.com/in/lukas-szyry-bb4846310
 * MQL5:       https://www.mql5.com/de/users/luxvs87
