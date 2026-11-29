@@ -1,23 +1,25 @@
-### Hi there, I'm ZAX-Mainframe 👋
+### Hi, I'm Lukas – I build and test trading systems for MetaTrader 5
 
-**Quantitative Systems Developer | C++ & MQL5 Engineer**
+Electronics technician by trade (test & measurement, medical technology, PLC), developer of automated trading systems in MQL5/C++ in my own project. My focus is not "the next magic EA" but systems that hold up: clean data, reproducible tests and strict risk management.
 
-I specialize in building low-latency, highly modular algorithmic trading systems, execution engines, and institutional-grade risk management frameworks for MetaTrader 5. My focus is on writing clean, secure, and object-oriented code that protects capital and executes trades reliably under high market volatility.
+**What I work on**
+- Expert Advisors for MetaTrader 5, mainly gold (XAUUSD) – 6 products in the MQL5 Market
+- A gap-free tick database for gold from 2010 to today (~700 million ticks) and my own test pipeline on top of it
+- Walk-forward and out-of-sample testing, market-phase analysis, broker-independence checks
+- Python + SQL for evaluation, reporting and documentation
 
-### 🛠 Tech Stack & Expertise
+**How I test** (short version)
+1. Screening over 16+ years of tick data
+2. Walk-forward: 3 years optimize, 1 year test, rolling
+3. Phase matrix: trend × volatility – a system has to survive more than one market regime
+4. Holdout: the last 12 months stay untouched until the end
+5. Broker check: same trades on brokers with different server clocks, real ticks, real swap
 
-* **Languages:** C++, MQL5,
-* **Core Competencies:** Algorithmic Trading, Expert Advisor (EA) Architecture, Quantitative Execution
-* **Trading Infrastructure:** Dynamic Risk Sizing, Equity Drawdown Circuit Breakers, Spread/Slippage Guards
-* **Broker Handling:** Advanced validation of `StopsLevel`, `FreezeLevel`, and execution modes (FOK, IOC)
+**This profile** shows how I work – architecture, methods, results and small free building blocks. The source code of my commercial systems stays private.
 
-### 💼 Open to Work & Freelance
+**Need something built?** Freelance jobs, an idea you want turned into an EA or indicator, or a second opinion on a backtest – send me a message on [MQL5](https://www.mql5.com/en/users/luxvs87).
 
-I am currently available for **freelance contracts** and **remote roles** in Quantitative Development. 
-Whether you need a robust trading algorithm built from scratch or advanced risk modules integrated into your existing systems – let's connect.
-
-📫 **How to reach me:**
-
-* Email:      zaxmainframe@gmail.com
-* LinkedIn:   https://www.linkedin.com/in/lukas-szyry-bb4846310
-* MQL5:       https://www.mql5.com/en/users/luxvs87
+**Links**
+- MQL5 profile: https://www.mql5.com/en/users/luxvs87
+- MQL5 products: https://www.mql5.com/en/users/luxvs87/seller
+- Free code in the MQL5 Code Base: https://www.mql5.com/en/users/luxvs87/publications
