@@ -2,6 +2,8 @@
 
 Electronics technician by trade (test & measurement, medical technology, PLC), developer of automated trading systems in MQL5/C++ in my own project. My focus is not "the next magic EA" but systems that hold up: clean data, reproducible tests and strict risk management.
 
+**Start here:** how I test and build trading systems – [mql5-trading-engineering](https://github.com/ZAX-Mainframe/mql5-trading-engineering)
+
 **What I work on**
 - Expert Advisors for MetaTrader 5, mainly gold (XAUUSD) – 6 products in the MQL5 Market
 - A gap-free tick database for gold from 2010 to today (~700 million ticks) and my own test pipeline on top of it
